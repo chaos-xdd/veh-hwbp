@@ -231,8 +231,7 @@ Upon successful execution, the output will look like this:
 ## 📂 Project Directory Structure
 
 ```text
-exploit development/
-├── hwbps.cpp       # Original C++ source with verbose line-by-line comments
+VEH-HWBP
 ├── hwbpc2.cpp      # Comment-free, production-ready C++ source
 └── README.md       # Project documentation (this file)
 ```
